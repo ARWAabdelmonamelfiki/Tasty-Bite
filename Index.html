@@ -1,0 +1,359 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bite</title>
+    
+    <link rel="Stylesheet" href="Style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./Image/asset 0.png">
+</head>
+
+<body>
+
+<input type="checkbox" id="darkToggle" hidden>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <div class="logo">Tasty<span>Bite</span></div>
+
+    <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#chefs">Chefs</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="login.html" class="signin-btn">Log In</a>
+        <a href="Cart.html" class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count">2</span>
+        </a>
+    </div>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="mealify-container">
+    <div class="mealify-container-text">
+      <h1>Enjoy Your Healthy <br> Delicious Food</h1>
+      <p>
+        Sed autem laudantium dolores. Voluptatem itaque ea consequatur eveniet. 
+        Eum quas beatae cumque eum quaerat.
+      </p>
+
+      <div class="buttons">
+        <a href="#video" class="video-btn">
+          <span class="play-icon">▶</span> 
+          Watch a Video
+        </a>
+        <a href="#book" class="book-btn">Book a Table</a>
+      </div>
+    </div>
+
+    <div class="mealify-container-image">
+      <img src="./Image/asset 0.png" alt="Delicious Food" class="drop-shadow-img">
+    </div>
+</section>
+
+<!-- CHEFS -->
+<section class="chefs" id="chefs">
+  <h2 class="chefs-title">Our <span>Chefs</span></h2>
+    <div class="chefs-container">
+        <div class="chef-card">
+            <img src="./Image/asset 1.jpeg" alt="Walter White">
+            <h3>Walter White</h3>
+            <p class="role">Master Chef</p>
+            <p class="description">Velit aut quia fugit et et...</p>
+        </div>
+
+        <div class="chef-card">
+            <img src="./Image/asset 2.jpeg" alt="Sarah Jhonson">
+            <h3>Sarah Jhonson</h3>
+            <p class="role">Patissier</p>
+            <p class="description">Quo esse repellendus quia id...</p>
+        </div>
+
+        <div class="chef-card">
+            <img src="./Image/asset 3.jpeg" alt="William Anderson">
+            <h3>William Anderson</h3>
+            <p class="role">Cook</p>
+            <p class="description">Vero omnis enim consequatur...</p>
+        </div>
+
+    </div>
+</section>
+
+<br><br><br>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+    <h2 class="menu-title">Our <span>Menu</span></h2>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="./Image/asset 8.jpeg" alt="">
+            <h3>Beef Burger</h3>
+            <p>Juicy grilled beef burger</p>
+            <span>$8.99</span>
+            
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Beef Burger"
+       data-price="8.99"
+       data-img="./Image/asset 8.jpeg"></i>
+            
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/asset 4.jpeg" alt="">
+            <h3>Cheese Pizza</h3>
+            <p>Cheesy Italian pizza</p>
+            <span>$10.50</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Cheese Pizza"
+       data-price="11.99"
+       data-img="./Image/asset 4.jpeg"></i>
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/asset 9.jpeg" alt="">
+            <h3>Fried Chicken</h3>
+            <p>Crispy golden chicken</p>
+            <span>$7.99</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Fried Chicken"
+       data-price="10.99"
+       data-img="./Image/asset 9.jpeg"></i>
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/Tomato Chicken Pasta (No Cream).jpeg" alt="">
+            <h3>Chicken Pasta</h3>
+            <p>Creamy Alfredo pasta</p>
+            <span>$9.50</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Chicken Pasta"
+       data-price="12.99"
+       data-img="/Image/Tomato Chicken Pasta (No Cream).jpeg"></i>
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/asset 6.jpeg" alt="">
+            <h3>Grilled Steak</h3>
+            <p>Perfectly cooked steak</p>
+            <span>$14.99</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Grilled Steak"
+       data-price="9.9"
+       data-img="./Image/asset 8.jpeg"></i>
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/Fresh Avocado & Greens Salad.jpeg" alt="">
+            <h3>Fresh Salad</h3>
+            <p>Healthy green salad</p>
+            <span>$5.99</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Beef Burger"
+       data-price="8.99"
+       data-img="./Image/Fresh Avocado & Greens Salad.jpeg"></i>
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/Gourmet Ciabatta Sandwich.jpeg" alt="">
+            <h3>Sandwich</h3>
+            <p>Loaded chicken sandwich</p>
+            <span>$6.50</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Sandwich"
+       data-price="8.9"
+       data-img="./Image/Gourmet Ciabatta Sandwich.jpeg"></i>
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/Delicious Creamy Yogurt and Spiced Chicken Shawarma Recipe for Flavorful Meals.jpeg" alt="">
+            <h3>Shawarma</h3>
+            <p>Middle eastern flavor</p>
+            <span>$4.99</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Shawarma"
+       data-price="6.9"
+       data-img="./Image/Delicious Creamy Yogurt and Spiced Chicken Shawarma Recipe for Flavorful Meals.jpeg"></i>
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/This Seafood Paella is a masterpiece of Spanish cuisine_ It is loaded with tons of seafood, and the method of cooking will give you an amazing meal_.jpeg" alt="">
+            <h3>Seafood Platter</h3>
+            <p>Fresh seafood mix</p>
+            <span>$16.99</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Seafood Platter"
+       data-price="12.99"
+       data-img="./Image/This Seafood Paella is a masterpiece of Spanish cuisine_ It is loaded with tons of seafood, and the method of cooking will give you an amazing meal_.jpeg"></i>
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/Crispy Air Fryer Garlic Parmesan Fries Recipe.jpeg" alt="">
+            <h3>French Fries</h3>
+            <p>Crispy potato fries</p>
+            <span>$3.99</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="French Fries"
+       data-price="13.99"
+       data-img="./Image/Crispy Air Fryer Garlic Parmesan Fries Recipe.jpeg"></i>
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/download (6).jpeg" alt="">
+            <h3>Fresh Juice</h3>
+            <p>Natural fruit juice</p>
+            <span>$2.99</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Fresh Juice"
+       data-price="14"
+       data-img="./Image/download (6).jpeg"></i>
+        </div>
+
+        <div class="menu-card">
+            <img src="./Image/Chocolate Strawberry Cake.jpeg" alt="">
+            <h3>Chocolate Cake</h3>
+            <p>Sweet dessert cake</p>
+            <span>$5.50</span>
+            <i class="fa-solid fa-cart-plus cart-icon-item add-to-cart"
+       data-name="Chocolate Cake"
+       data-price="15"
+       data-img="./Image/Chocolate Strawberry Cake.jpeg"></i>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-wrapper" id="contact">
+  <div class="contact-card">
+
+    <div class="contact-left">
+      <h2>Visit Our Restaurant 🍽️</h2>
+      <p class="desc">
+        Enjoy a unique dining experience with fresh ingredients and a cozy atmosphere.
+      </p>
+
+      <div class="info">
+        <div class="info-item">
+          <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h4>Location</h4>
+            <p>12 Nile Street, Cairo, Egypt</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <h4>Opening Hours</h4>
+            <p>Daily: 10:00 AM – 12:00 AM</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <h4>Reservation</h4>
+            <p>+20 100 123 4567</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <h4>Email</h4>
+            <p>booking@restaurant.com</p>
+          </div>
+        </div>
+      </div>
+
+      <h5 class="follow">Follow us</h5>
+
+      <div class="social">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-tiktok"></i>
+      </div>
+    </div>
+
+    <div class="contact-right">
+      <h2>Reserve a Table</h2>
+
+      <form>
+        <div class="row">
+          <div class="field">
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="John Doe">
+          </div>
+
+          <div class="field">
+            <label>Guests</label>
+           <input type="number" id="guests" placeholder="2">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label>Date</label>
+            <input type="date" id="date">
+          </div>
+
+          <div class="field">
+            <label>Time</label>
+           <input type="time" id="time">
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Phone</label>
+          <input type="text" id="phone" placeholder="+20...">
+        </div>
+
+        <div class="field">
+          <label>Special Request</label>
+          <textarea placeholder="Any special requests..."></textarea>
+        </div>
+
+        <button type="submit">Book Now</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-top">
+        <div class="logo">
+            <i class="fa-solid fa-burger"></i> tasty<span>bite</span>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 TastyBite. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="Main.Js"></script>
+
+</body>
+</html>
